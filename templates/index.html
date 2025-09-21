@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Student Attendance System</title>
+  <style>
+    body { font-family: Arial; text-align: center; background: #f4f6f9; }
+    h1 { color: #2c3e50; }
+    .video { margin-top: 20px; }
+    a { display:block; margin-top:20px; text-decoration:none; color:#fff; background:#2c3e50; padding:10px; border-radius:8px; width:200px; margin:auto; }
+  </style>
+</head>
+<body>
+  <h1>Face Recognition Based Student Attendance System</h1>
+  <div class="video">
+    <img src="{{ url_for('video_feed') }}" width="720" height="560">
+  </div>
+  <a href="/report">View Attendance Report</a>
+</body>
+</html>
